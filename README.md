@@ -1,12 +1,41 @@
-# React + Vite
+# 🔗 AccountSync
+AccountSync helps users compose, schedule, and manage outreach across multiple accounts from a single clean interface.  
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Live demo (Vercel link once test-version is updated)
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Features
+- Multi-account selection (Gmail, Outlook, Teams – mocked for MVP)  
+- AI-style draft generator (personalized to recipient + purpose)  
+- Scheduling with calendar + time input  
+- Outbox with status updates (“Scheduled”, “Ready to Send”)  
+- Auto follow-up draft generator  
+- Modern beige/cream/brown UI for a calm, professional experience
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Future Scope
+- Real account integration via Gmail (Google API), Outlook & Teams (Microsoft Graph API) using OAuth 2.0
+- AI-powered draft generation using GPT models
+- Smart scheduling to suggest best send times based on time zones and engagement
+- Automated follow-ups if no response is detected
+- Mobile app version (React Native + Expo) for iOS and Android
+
+---
+
+## 🛠 Tech Stack
+- **Frontend:** React (Vite)  
+- **Styling:** Custom CSS  
+- **Deployment:** Vercel  
+- **Persistence:** LocalStorage (MVP)  
+
+---
+
+## 🚀 Getting Started
+```bash
+npm install
+npm run dev
+
+---
+💼 Built by **Sreya Gudipati**
